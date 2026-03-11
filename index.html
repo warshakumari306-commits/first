@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="">
+      <fieldset>
+        <legend>User Form Details And Submit it </legend>
+        <label for="name">Names: </label>
+        <input
+          type="text"
+          multiple
+          minlength="3"
+          maxlength="15 "
+          id="name"
+          required
+          placeholder="Name"
+        />
+        <br />
+        <br />
+        <label for="email">Email: </label>
+        <input
+          type="email"
+          pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+          id="email"
+          required
+          placeholder="email"
+        />
+        <br />
+        <input type="color" />
+        <br />
+        <label for="pass">Password: </label>
+        <input type="password" required id="pass" placeholder="Password" />
+        <br />
+        <input type="datetime-local" required /> <br />
+        <input type="radio" required id="male" name="gender" />
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" />
+        <label for="female">Female</label> <br />
+        <br />
+        <input type="checkbox" id="ch" />
+        <label for="ch">I agree Terms And Condition</label> <br />
+        <input type="file" accept=".png,.jpg,.jpeg" /> <br />
+        <input
+          type="image"
+          src="https://images.pexels.com/photos/9611/flowers.jpg?cs=srgb&dl=pexels-free-nature-stock-9611.jpg&fm=jpg"
+          width="500px"
+          height="500px"
+        />
+        <br />
+        <input type="number" min="18" max="24" />
+        <br />
+        <input type="range" max="100" value="100" />
+        <br />
+        <button type="submit">Submit</button>
+        <input type="submit" /> <input type="reset" /> <br />
+        <input type="search" placeholder="search" /> <br />
+        <input type="url" placeholder="url" />
+        
+
+        <select name="" id="">
+          <optgroup label="Veg">
+            <option value="">White Rice</option>
+            <option value="">Sambar</option>
+            <option value="">Avial</option>
+          </optgroup>
+          <optgroup label="Non-veg">
+            <option value="">Briyani</option>
+            <option value="">Chicken Rice</option>
+            <option value="">Mutton Chops</option>
+          </optgroup>
+        </select>
+        <textarea name="" id=""></textarea>
+        
+
+        <br>
+        <label for="list">List</label>
+        <input type="text" id="list" list="cr">
+
+        <datalist id="cr">
+            <option value="HTML"></option>
+            <option value="CSS"></option>
+            <option value="Js"></option>
+            <option value="React"></option>
+        </datalist>
+
+      </fieldset>
+    </form>
+  </body>
+</html>
